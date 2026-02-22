@@ -1,0 +1,8 @@
+easyocr
+opencv-python
+pandas
+Pillow
+pytesseract
+PyMuPDF
+scikit-learn
+joblib

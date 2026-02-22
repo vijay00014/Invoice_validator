@@ -1,0 +1,9 @@
+{
+    "invoice_number": "INV-1001",
+    "date": "2024-05-20",
+    "vendor_name": "Tech Corp Solutions",
+    "gst_number": "27AAACR1234A1Z1",
+    "tax_amount": 180.00,
+    "total_amount": 1180.00,
+    "items": "Software License; Implementation Fee"
+}

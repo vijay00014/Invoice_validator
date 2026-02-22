@@ -1,0 +1,10 @@
+streamlit
+pytesseract
+opencv-python
+pandas
+numpy
+scikit-learn
+Levenshtein
+Pillow
+PyMuPDF
+openpyxl
